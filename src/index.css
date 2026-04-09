@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+section {
+  margin: 0;
+}
+
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+footer a:hover {
+  color: #0d6efd !important;
+}
+
+#services i {
+  transition: transform 0.3s;
+}
+
+#services i:hover {
+  transform: scale(1.2);
+}
+
+.social:hover {
+  opacity: 0.6;
+}
+.row.shadow {
+  background: white;
+  border-radius: 10px;
+}
